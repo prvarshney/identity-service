@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: identity-service
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.tracker.identity: DEBUG
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: when-authorized
+
