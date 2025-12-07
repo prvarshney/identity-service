@@ -1,4 +1,4 @@
-package com.tracker.identity.controller;
+package com.brandbuilders.tracker.identity.controller;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;

@@ -1,4 +1,4 @@
-package com.tracker.identity;
+package com.brandbuilders.tracker.identity;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
